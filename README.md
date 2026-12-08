@@ -19,4 +19,4 @@ I ❤️ bringing ideas to life—whether it's through immersive **game developm
 ---
 
 ### Socials  
-[<img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white">](https://www.youtube.com/@xreta_03)  
+[<img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white">](https://www.youtube.com/@xreta_03) [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/Z2uTfzfe4Q) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/samanta_sh98820) 
